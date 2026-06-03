@@ -9001,7 +9001,7 @@
 			<key>contentName</key>
 			<string>source.js.embedded.ripple-isolated</string>
 			<key>end</key>
-			<string>(?=(?:\r?\n)?[ \t]*---[ \t]*$)</string>
+			<string>(?=(?:\r?\n)?[ \t]*(?:---[ \t]*$|&lt;(?=[a-zA-Z/&gt;])|@(?:if|for|switch|try)(?![_$[:alnum:]])))</string>
 			<key>name</key>
 			<string>meta.embedded.setup.tsrx</string>
 			<key>patterns</key>
