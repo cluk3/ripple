@@ -389,7 +389,10 @@ module.exports = grammar({
 		template_fence: () => token(prec(1, '---')),
 
 		template_setup_section: ($) =>
-			seq(repeat1(field('statement', $._template_setup_statement)), field('fence', $.template_fence)),
+			seq(
+				repeat(field('statement', $._template_setup_statement)),
+				field('fence', $.template_fence),
+			),
 
 		_template_setup_statement: ($) =>
 			choice(
@@ -423,6 +426,7 @@ module.exports = grammar({
 
 		_jsx_template_child: ($) =>
 			choice(
+				$.template_setup_section,
 				prec(2, $.style_element),
 				$.jsx_text,
 				$.jsx_element,
@@ -470,13 +474,18 @@ module.exports = grammar({
 				field('body', $.jsx_switch_body),
 			),
 
-		jsx_switch_body: ($) =>
-			seq('{', repeat(choice($.jsx_switch_case, $.jsx_switch_default)), '}'),
+		jsx_switch_body: ($) => seq('{', repeat(choice($.jsx_switch_case, $.jsx_switch_default)), '}'),
 
 		jsx_switch_case: ($) =>
-			seq('case', field('value', $.expression), ':', repeat(field('children', $._jsx_template_child))),
+			seq(
+				'case',
+				field('value', $.expression),
+				':',
+				repeat(field('children', $._jsx_template_child)),
+			),
 
-		jsx_switch_default: ($) => seq('default', ':', repeat(field('children', $._jsx_template_child))),
+		jsx_switch_default: ($) =>
+			seq('default', ':', repeat(field('children', $._jsx_template_child))),
 
 		jsx_try_expression: ($) =>
 			seq(
@@ -493,7 +502,13 @@ module.exports = grammar({
 		jsx_catch_clause: ($) =>
 			seq(
 				'catch',
-				optional(seq('(', commaSep1(field('parameter', choice($.identifier, $._destructuring_pattern))), ')')),
+				optional(
+					seq(
+						'(',
+						commaSep1(field('parameter', choice($.identifier, $._destructuring_pattern))),
+						')',
+					),
+				),
 				field('body', $.jsx_template_block),
 			),
 
