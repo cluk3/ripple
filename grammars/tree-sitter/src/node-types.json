@@ -2552,6 +2552,22 @@
         "required": false,
         "types": [
           {
+            "type": "break_statement",
+            "named": true
+          },
+          {
+            "type": "continue_statement",
+            "named": true
+          },
+          {
+            "type": "empty_statement",
+            "named": true
+          },
+          {
+            "type": "if_statement",
+            "named": true
+          },
+          {
             "type": "jsx_element",
             "named": true
           },
@@ -2588,7 +2604,15 @@
             "named": true
           },
           {
+            "type": "return_statement",
+            "named": true
+          },
+          {
             "type": "style_element",
+            "named": true
+          },
+          {
+            "type": "throw_statement",
             "named": true
           }
         ]
@@ -2614,6 +2638,22 @@
         "required": false,
         "types": [
           {
+            "type": "break_statement",
+            "named": true
+          },
+          {
+            "type": "continue_statement",
+            "named": true
+          },
+          {
+            "type": "empty_statement",
+            "named": true
+          },
+          {
+            "type": "if_statement",
+            "named": true
+          },
+          {
             "type": "jsx_element",
             "named": true
           },
@@ -2650,7 +2690,15 @@
             "named": true
           },
           {
+            "type": "return_statement",
+            "named": true
+          },
+          {
             "type": "style_element",
+            "named": true
+          },
+          {
+            "type": "throw_statement",
             "named": true
           }
         ]
@@ -2692,6 +2740,22 @@
         "required": false,
         "types": [
           {
+            "type": "break_statement",
+            "named": true
+          },
+          {
+            "type": "continue_statement",
+            "named": true
+          },
+          {
+            "type": "empty_statement",
+            "named": true
+          },
+          {
+            "type": "if_statement",
+            "named": true
+          },
+          {
             "type": "jsx_element",
             "named": true
           },
@@ -2728,7 +2792,15 @@
             "named": true
           },
           {
+            "type": "return_statement",
+            "named": true
+          },
+          {
             "type": "style_element",
+            "named": true
+          },
+          {
+            "type": "throw_statement",
             "named": true
           }
         ]

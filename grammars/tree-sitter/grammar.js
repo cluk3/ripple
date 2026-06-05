@@ -105,6 +105,7 @@ module.exports = grammar({
 		[$.union_type, $.function_type],
 		[$.for_in_statement, $.primary_expression],
 		[$.declaration, $.template_setup_section],
+		[$.template_setup_section, $.jsx_template_block],
 		[$.jsx_template_block, $.primary_expression],
 		[$.jsx_template_block],
 		[$.statement_block, $.jsx_expression],
@@ -428,7 +429,7 @@ module.exports = grammar({
 			seq(
 				'{',
 				optional(field('children', $.jsx_text)),
-				optional($.template_setup_section),
+				optional(prec.dynamic(1, $.template_setup_section)),
 				repeat(field('children', $._jsx_template_child)),
 				'}',
 			),
@@ -445,6 +446,12 @@ module.exports = grammar({
 				$.jsx_for_expression,
 				$.jsx_switch_expression,
 				$.jsx_try_expression,
+				$.if_statement,
+				$.return_statement,
+				$.throw_statement,
+				$.break_statement,
+				$.continue_statement,
+				$.empty_statement,
 			),
 
 		jsx_if_expression: ($) =>
