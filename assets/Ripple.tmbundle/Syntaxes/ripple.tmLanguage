@@ -8867,11 +8867,19 @@
 				</dict>
 				<dict>
 					<key>include</key>
+					<string>#tsrx-template-fence</string>
+				</dict>
+				<dict>
+					<key>include</key>
 					<string>#tsrx-template-switch-case-label</string>
 				</dict>
 				<dict>
 					<key>include</key>
 					<string>#tsrx-template-child-directive</string>
+				</dict>
+				<dict>
+					<key>include</key>
+					<string>#tsrx-template-setup-section</string>
 				</dict>
 				<dict>
 					<key>include</key>

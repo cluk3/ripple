@@ -6541,10 +6541,16 @@
           "include": "#jsx-evaluated-code"
         },
         {
+          "include": "#tsrx-template-fence"
+        },
+        {
           "include": "#tsrx-template-switch-case-label"
         },
         {
           "include": "#tsrx-template-child-directive"
+        },
+        {
+          "include": "#tsrx-template-setup-section"
         },
         {
           "include": "#jsx-tag-code"
