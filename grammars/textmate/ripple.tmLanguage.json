@@ -212,6 +212,47 @@
         }
       }
     },
+    "tsrx-template-fence-and-content": {
+      "begin": "^[ \\t]*(---)[ \\t]*$",
+      "beginCaptures": {
+        "0": {
+          "name": "comment.line.tsrx.template-fence"
+        },
+        "1": {
+          "name": "comment.line.tsrx.template-fence"
+        }
+      },
+      "end": "(?=</)",
+      "patterns": [
+        {
+          "include": "#jsx-evaluated-code"
+        },
+        {
+          "include": "#tsrx-template-child-directive"
+        },
+        {
+          "include": "#jsx-tag-code"
+        },
+        {
+          "include": "#jsx-tag-style"
+        },
+        {
+          "include": "#jsx-tag-fragment"
+        },
+        {
+          "include": "#jsx-tag-without-attributes"
+        },
+        {
+          "include": "#jsx-tag"
+        },
+        {
+          "include": "#jsx-entities"
+        },
+        {
+          "include": "#jsx-text"
+        }
+      ]
+    },
     "tsrx-template-setup-section": {
       "name": "meta.embedded.setup.tsrx",
       "contentName": "source.js.embedded.tsrx-isolated",
@@ -6504,7 +6545,7 @@
           "include": "#jsx-evaluated-code"
         },
         {
-          "include": "#tsrx-template-fence"
+          "include": "#tsrx-template-fence-and-content"
         },
         {
           "include": "#tsrx-template-child-directive"

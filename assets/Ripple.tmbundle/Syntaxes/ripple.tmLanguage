@@ -4876,7 +4876,7 @@
 				</dict>
 				<dict>
 					<key>include</key>
-					<string>#tsrx-template-fence</string>
+					<string>#tsrx-template-fence-and-content</string>
 				</dict>
 				<dict>
 					<key>include</key>
@@ -9084,6 +9084,65 @@
 			<string>^[ \t]*(---)[ \t]*$</string>
 			<key>name</key>
 			<string>comment.line.tsrx.template-fence</string>
+		</dict>
+		<key>tsrx-template-fence-and-content</key>
+		<dict>
+			<key>begin</key>
+			<string>^[ \t]*(---)[ \t]*$</string>
+			<key>beginCaptures</key>
+			<dict>
+				<key>0</key>
+				<dict>
+					<key>name</key>
+					<string>comment.line.tsrx.template-fence</string>
+				</dict>
+				<key>1</key>
+				<dict>
+					<key>name</key>
+					<string>comment.line.tsrx.template-fence</string>
+				</dict>
+			</dict>
+			<key>end</key>
+			<string>(?=&lt;/)</string>
+			<key>patterns</key>
+			<array>
+				<dict>
+					<key>include</key>
+					<string>#jsx-evaluated-code</string>
+				</dict>
+				<dict>
+					<key>include</key>
+					<string>#tsrx-template-child-directive</string>
+				</dict>
+				<dict>
+					<key>include</key>
+					<string>#jsx-tag-code</string>
+				</dict>
+				<dict>
+					<key>include</key>
+					<string>#jsx-tag-style</string>
+				</dict>
+				<dict>
+					<key>include</key>
+					<string>#jsx-tag-fragment</string>
+				</dict>
+				<dict>
+					<key>include</key>
+					<string>#jsx-tag-without-attributes</string>
+				</dict>
+				<dict>
+					<key>include</key>
+					<string>#jsx-tag</string>
+				</dict>
+				<dict>
+					<key>include</key>
+					<string>#jsx-entities</string>
+				</dict>
+				<dict>
+					<key>include</key>
+					<string>#jsx-text</string>
+				</dict>
+			</array>
 		</dict>
 		<key>tsrx-template-loop-directive</key>
 		<dict>
