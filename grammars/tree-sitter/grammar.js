@@ -445,6 +445,8 @@ module.exports = grammar({
 				$.jsx_for_expression,
 				$.jsx_switch_expression,
 				$.jsx_try_expression,
+				$.break_statement,
+				$.continue_statement,
 			),
 
 		jsx_if_expression: ($) =>
