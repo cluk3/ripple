@@ -26,6 +26,7 @@
   "]"
   ")"
   "</style>"
+  (template_fence)
 ] @outdent
 
 (jsx_closing_element) @outdent

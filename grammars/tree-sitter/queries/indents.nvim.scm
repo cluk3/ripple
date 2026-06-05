@@ -15,7 +15,7 @@
   (parenthesized_expression ")" @indent.end)
   (jsx_expression "}" @indent.end)
   (style_element "</style>" @indent.end)
-  (template_setup_section)
+  (template_setup_section (template_fence) @indent.end)
   (module_body "}" @indent.end)
 ] @indent.begin
 
@@ -42,6 +42,7 @@
   "]"
   ")"
   "</style>"
+  (template_fence)
   (jsx_closing_element)
   (jsx_closing_fragment)
 ] @indent.branch

@@ -711,6 +711,10 @@ module.exports = grammar({
 				$.jsx_element,
 				$.jsx_fragment,
 				$.jsx_self_closing_element,
+				$.jsx_if_expression,
+				$.jsx_for_expression,
+				$.jsx_switch_expression,
+				$.jsx_try_expression,
 			),
 
 		module_declaration: ($) =>
