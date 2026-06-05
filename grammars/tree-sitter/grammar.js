@@ -104,7 +104,10 @@ module.exports = grammar({
 		[$.intersection_type, $.function_type],
 		[$.union_type, $.function_type],
 		[$.for_in_statement, $.primary_expression],
-		[$.declaration, $.template_setup_section],
+		[$.declaration],
+		[$.declaration, $.template_setup_section, $.jsx_element],
+		[$.declaration, $.jsx_element],
+		[$.template_setup_section, $.jsx_element],
 		[$.jsx_template_block, $.primary_expression],
 		[$.jsx_template_block],
 		[$.statement_block, $.jsx_expression],
@@ -1054,6 +1057,7 @@ module.exports = grammar({
 		_jsx_child: ($) =>
 			choice(
 				$.template_setup_section,
+				$._template_setup_statement,
 				$.jsx_if_expression,
 				$.jsx_for_expression,
 				$.jsx_switch_expression,
