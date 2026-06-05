@@ -441,6 +441,7 @@ module.exports = grammar({
 				$.jsx_fragment,
 				$.jsx_self_closing_element,
 				$.jsx_expression,
+				$.jsx_statement_container,
 				$.jsx_if_expression,
 				$.jsx_for_expression,
 				$.jsx_switch_expression,
@@ -533,6 +534,8 @@ module.exports = grammar({
 			),
 
 		jsx_finally_clause: ($) => seq('finally', field('body', $.jsx_template_block)),
+
+		jsx_statement_container: ($) => seq('@', $.jsx_template_block),
 
 		style_element: ($) =>
 			prec(
@@ -711,6 +714,7 @@ module.exports = grammar({
 				$.jsx_element,
 				$.jsx_fragment,
 				$.jsx_self_closing_element,
+				$.jsx_statement_container,
 			),
 
 		module_declaration: ($) =>
@@ -1054,6 +1058,7 @@ module.exports = grammar({
 		_jsx_child: ($) =>
 			choice(
 				$.template_setup_section,
+				$.jsx_statement_container,
 				$.jsx_if_expression,
 				$.jsx_for_expression,
 				$.jsx_switch_expression,
