@@ -1,0 +1,131 @@
+==================
+Arrow Code Block Body
+==================
+
+const App = () => @{
+  const x = 1;
+  <div>{x}</div>
+};
+
+---
+
+(program
+  (variable_declaration
+    (variable_declarator
+      name: (identifier)
+      (initializer
+        (arrow_function
+          parameters: (formal_parameters)
+          body: (jsx_code_block
+            (component_statement
+              (variable_declaration
+                (variable_declarator
+                  name: (identifier)
+                  (initializer
+                    (number)))))
+            (component_statement
+              (expression_statement
+                (jsx_element
+                  open_tag: (jsx_opening_element
+                    name: (jsx_element_name
+                      (identifier)))
+                  children: (jsx_expression
+                    (component_statement
+                      (expression_statement
+                        (identifier))))
+                  close_tag: (jsx_closing_element
+                    name: (jsx_element_name
+                      (identifier))))))))))))
+
+==================
+Arrow If Expression Body
+==================
+
+const App = (show) => @if (show) {
+  <div>Visible</div>
+} else {
+  <div>Hidden</div>
+};
+
+---
+
+(program
+  (variable_declaration
+    (variable_declarator
+      name: (identifier)
+      (initializer
+        (arrow_function
+          parameters: (formal_parameters
+            (required_parameter
+              pattern: (identifier)))
+          body: (jsx_if_expression
+            condition: (parenthesized_expression
+              (identifier))
+            consequence: (jsx_template_block
+              children: (jsx_text)
+              children: (jsx_element
+                open_tag: (jsx_opening_element
+                  name: (jsx_element_name
+                    (identifier)))
+                children: (jsx_text)
+                close_tag: (jsx_closing_element
+                  name: (jsx_element_name
+                    (identifier))))
+              children: (jsx_text))
+            alternative: (jsx_template_block
+              children: (jsx_text)
+              children: (jsx_element
+                open_tag: (jsx_opening_element
+                  name: (jsx_element_name
+                    (identifier)))
+                children: (jsx_text)
+                close_tag: (jsx_closing_element
+                  name: (jsx_element_name
+                    (identifier))))
+              children: (jsx_text))))))))
+
+==================
+Code Block As JSX Child
+==================
+
+const App = () => <div>@{
+  const x = 1;
+  <span>{x}</span>
+}</div>;
+
+---
+
+(program
+  (variable_declaration
+    (variable_declarator
+      name: (identifier)
+      (initializer
+        (arrow_function
+          parameters: (formal_parameters)
+          body: (jsx_element
+            open_tag: (jsx_opening_element
+              name: (jsx_element_name
+                (identifier)))
+            children: (jsx_code_block
+              (component_statement
+                (variable_declaration
+                  (variable_declarator
+                    name: (identifier)
+                    (initializer
+                      (number)))))
+              (component_statement
+                (expression_statement
+                  (jsx_element
+                    open_tag: (jsx_opening_element
+                      name: (jsx_element_name
+                        (identifier)))
+                    children: (jsx_expression
+                      (component_statement
+                        (expression_statement
+                          (identifier))))
+                    close_tag: (jsx_closing_element
+                      name: (jsx_element_name
+                        (identifier)))))))
+            close_tag: (jsx_closing_element
+              name: (jsx_element_name
+                (identifier)))))))))

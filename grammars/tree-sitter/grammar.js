@@ -107,6 +107,8 @@ module.exports = grammar({
 		[$.declaration, $.template_setup_section],
 		[$.jsx_template_block, $.primary_expression],
 		[$.jsx_template_block],
+		[$.jsx_code_block, $.object],
+		[$.arrow_function, $.property_name],
 		[$.statement_block, $.jsx_expression],
 		[$.statement_block, $.component_statement],
 		[$.declaration, $.component_statement],
@@ -441,11 +443,15 @@ module.exports = grammar({
 				$.jsx_fragment,
 				$.jsx_self_closing_element,
 				$.jsx_expression,
+				$.jsx_code_block,
 				$.jsx_if_expression,
 				$.jsx_for_expression,
 				$.jsx_switch_expression,
 				$.jsx_try_expression,
 			),
+
+		jsx_code_block: ($) =>
+			seq('@', '{', repeat($.component_statement), '}'),
 
 		jsx_if_expression: ($) =>
 			seq(
@@ -711,6 +717,7 @@ module.exports = grammar({
 				$.jsx_element,
 				$.jsx_fragment,
 				$.jsx_self_closing_element,
+				$.jsx_code_block,
 			),
 
 		module_declaration: ($) =>
@@ -915,7 +922,18 @@ module.exports = grammar({
 				choice(field('parameter', $.identifier), field('parameters', $.formal_parameters)),
 				optional($._type_annotation),
 				'=>',
-				field('body', choice($.expression, $.statement_block)),
+				field(
+					'body',
+					choice(
+						$.expression,
+						$.statement_block,
+						$.jsx_code_block,
+						$.jsx_if_expression,
+						$.jsx_for_expression,
+						$.jsx_switch_expression,
+						$.jsx_try_expression,
+					),
+				),
 			),
 
 		class_expression: ($) =>
@@ -1054,6 +1072,7 @@ module.exports = grammar({
 		_jsx_child: ($) =>
 			choice(
 				$.template_setup_section,
+				$.jsx_code_block,
 				$.jsx_if_expression,
 				$.jsx_for_expression,
 				$.jsx_switch_expression,

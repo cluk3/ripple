@@ -166,6 +166,10 @@
         "named": true
       },
       {
+        "type": "jsx_code_block",
+        "named": true
+      },
+      {
         "type": "jsx_element",
         "named": true
       },
@@ -411,6 +415,26 @@
         "types": [
           {
             "type": "expression",
+            "named": true
+          },
+          {
+            "type": "jsx_code_block",
+            "named": true
+          },
+          {
+            "type": "jsx_for_expression",
+            "named": true
+          },
+          {
+            "type": "jsx_if_expression",
+            "named": true
+          },
+          {
+            "type": "jsx_switch_expression",
+            "named": true
+          },
+          {
+            "type": "jsx_try_expression",
             "named": true
           },
           {
@@ -2022,6 +2046,21 @@
     "fields": {}
   },
   {
+    "type": "jsx_code_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "component_statement",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "jsx_element",
     "named": true,
     "fields": {
@@ -2029,6 +2068,10 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "jsx_code_block",
+            "named": true
+          },
           {
             "type": "jsx_element",
             "named": true
@@ -2267,6 +2310,10 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "jsx_code_block",
+            "named": true
+          },
           {
             "type": "jsx_element",
             "named": true
@@ -2552,6 +2599,10 @@
         "required": false,
         "types": [
           {
+            "type": "jsx_code_block",
+            "named": true
+          },
+          {
             "type": "jsx_element",
             "named": true
           },
@@ -2613,6 +2664,10 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "jsx_code_block",
+            "named": true
+          },
           {
             "type": "jsx_element",
             "named": true
@@ -2691,6 +2746,10 @@
         "multiple": true,
         "required": false,
         "types": [
+          {
+            "type": "jsx_code_block",
+            "named": true
+          },
           {
             "type": "jsx_element",
             "named": true
