@@ -68,6 +68,9 @@
           "include": "#declaration"
         },
         {
+          "include": "#component-switch-statement"
+        },
+        {
           "include": "#control-statement"
         },
         {
@@ -3077,6 +3080,105 @@
             },
             {
               "include": "#statements"
+            }
+          ]
+        }
+      ]
+    },
+    "component-switch-statement": {
+      "name": "switch-statement.expr.js",
+      "begin": "(?<![_$[:alnum:]])(?:(?<=\\.\\.\\.)|(?<!\\.))(?=\\bswitch\\s*\\()",
+      "end": "\\}",
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.definition.block.js"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#comment"
+        },
+        {
+          "name": "switch-expression.expr.js",
+          "begin": "(?<![_$[:alnum:]])(?:(?<=\\.\\.\\.)|(?<!\\.))(switch)\\s*(\\()",
+          "beginCaptures": {
+            "1": {
+              "name": "keyword.control.switch.js"
+            },
+            "2": {
+              "name": "meta.brace.round.js"
+            }
+          },
+          "end": "\\)",
+          "endCaptures": {
+            "0": {
+              "name": "meta.brace.round.js"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#expression"
+            }
+          ]
+        },
+        {
+          "name": "switch-block.expr.js",
+          "begin": "\\{",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.block.js"
+            }
+          },
+          "end": "(?=\\})",
+          "patterns": [
+            {
+              "name": "case-clause.expr.js",
+              "begin": "(?<![_$[:alnum:]])(?:(?<=\\.\\.\\.)|(?<!\\.))(case|default(?=:))(?![_$[:alnum:]])(?:(?=\\.\\.\\.)|(?!\\.))",
+              "beginCaptures": {
+                "1": {
+                  "name": "keyword.control.switch.js"
+                }
+              },
+              "end": "(?=:)",
+              "patterns": [
+                {
+                  "include": "#expression"
+                }
+              ]
+            },
+            {
+              "begin": "(:)\\s*(\\{)",
+              "beginCaptures": {
+                "1": {
+                  "name": "case-clause.expr.js punctuation.definition.section.case-statement.js"
+                },
+                "2": {
+                  "name": "meta.block.js punctuation.definition.block.js"
+                }
+              },
+              "end": "\\}",
+              "endCaptures": {
+                "0": {
+                  "name": "meta.block.js punctuation.definition.block.js"
+                }
+              },
+              "contentName": "meta.block.js",
+              "patterns": [
+                {
+                  "include": "#component-statements"
+                }
+              ]
+            },
+            {
+              "match": "(:)",
+              "captures": {
+                "0": {
+                  "name": "case-clause.expr.js punctuation.definition.section.case-statement.js"
+                }
+              }
+            },
+            {
+              "include": "#component-statements"
             }
           ]
         }
