@@ -234,18 +234,17 @@ const App = ({ ready }) => <>
                       name: (identifier)
                       (initializer
                         (string))))
-                  statement: (expression_statement
-                    (jsx_element
-                      open_tag: (jsx_opening_element
-                        name: (jsx_element_name
-                          (identifier)))
-                      children: (jsx_expression
-                        (component_statement
-                          (expression_statement
-                            (identifier))))
-                      close_tag: (jsx_closing_element
-                        name: (jsx_element_name
-                          (identifier))))))
+                  children: (jsx_element
+                    open_tag: (jsx_opening_element
+                      name: (jsx_element_name
+                        (identifier)))
+                    children: (jsx_expression
+                      (component_statement
+                        (expression_statement
+                          (identifier))))
+                    close_tag: (jsx_closing_element
+                      name: (jsx_element_name
+                        (identifier)))))
                 children: (jsx_text)))
             children: (jsx_text)
             children: (jsx_try_expression
@@ -259,20 +258,19 @@ const App = ({ ready }) => <>
                         (call_expression
                           function: (identifier)
                           arguments: (arguments)))))
-                  statement: (expression_statement
-                    (jsx_element
-                      open_tag: (jsx_opening_element
-                        name: (jsx_element_name
-                          (identifier)))
-                      children: (jsx_expression
-                        (component_statement
-                          (expression_statement
-                            (member_expression
-                              object: (identifier)
-                              property: (identifier)))))
-                      close_tag: (jsx_closing_element
-                        name: (jsx_element_name
-                          (identifier))))))
+                  children: (jsx_element
+                    open_tag: (jsx_opening_element
+                      name: (jsx_element_name
+                        (identifier)))
+                    children: (jsx_expression
+                      (component_statement
+                        (expression_statement
+                          (member_expression
+                            object: (identifier)
+                            property: (identifier)))))
+                    close_tag: (jsx_closing_element
+                      name: (jsx_element_name
+                        (identifier)))))
                 children: (jsx_text)))
             children: (jsx_text)
             children: (jsx_expression
@@ -286,18 +284,17 @@ const App = ({ ready }) => <>
                           (member_expression
                             object: (identifier)
                             property: (identifier)))))
-                    statement: (expression_statement
-                      (jsx_element
-                        open_tag: (jsx_opening_element
-                          name: (jsx_element_name
-                            (identifier)))
-                        children: (jsx_expression
-                          (component_statement
-                            (expression_statement
-                              (identifier))))
-                        close_tag: (jsx_closing_element
-                          name: (jsx_element_name
-                            (identifier)))))))))
+                    children: (jsx_element
+                      open_tag: (jsx_opening_element
+                        name: (jsx_element_name
+                          (identifier)))
+                      children: (jsx_expression
+                        (component_statement
+                          (expression_statement
+                            (identifier))))
+                      close_tag: (jsx_closing_element
+                        name: (jsx_element_name
+                          (identifier))))))))
             children: (jsx_text)
             close_tag: (jsx_closing_fragment)))))))
 
@@ -664,18 +661,17 @@ function App() @{
             (identifier)
             (initializer
               (string))))
-        (expression_statement
-          (jsx_element
-            (jsx_opening_element
-              (jsx_element_name
-                (identifier)))
-            (jsx_expression
-              (component_statement
-                (expression_statement
-                  (identifier))))
-            (jsx_closing_element
-              (jsx_element_name
-                (identifier)))))))))
+        (jsx_element
+          (jsx_opening_element
+            (jsx_element_name
+              (identifier)))
+          (jsx_expression
+            (component_statement
+              (expression_statement
+                (identifier))))
+          (jsx_closing_element
+            (jsx_element_name
+              (identifier))))))))
 
 ==================
 Statement Container Arrow Body
@@ -702,18 +698,17 @@ const App = () => @{
                 (identifier)
                 (initializer
                   (string))))
-            (expression_statement
-              (jsx_element
-                (jsx_opening_element
-                  (jsx_element_name
-                    (identifier)))
-                (jsx_expression
-                  (component_statement
-                    (expression_statement
-                      (identifier))))
-                (jsx_closing_element
-                  (jsx_element_name
-                    (identifier)))))))))))
+            (jsx_element
+              (jsx_opening_element
+                (jsx_element_name
+                  (identifier)))
+              (jsx_expression
+                (component_statement
+                  (expression_statement
+                    (identifier))))
+              (jsx_closing_element
+                (jsx_element_name
+                  (identifier))))))))))
 
 ==================
 Control Flow Expression Bodies

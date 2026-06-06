@@ -682,6 +682,140 @@
         }
       ]
     },
+    "_jsx_sc_expression_statement": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "this"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "super"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "identifier"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "_reserved_identifier"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "number"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "string"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "template_string"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "regex"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "true"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "false"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "null"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "undefined"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "object"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "array"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "function_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "arrow_function"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "class_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "call_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "member_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "subscript_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "assignment_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "augmented_assignment_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "await_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "unary_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "binary_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "ternary_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "update_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "new_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "yield_expression"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "parenthesized_expression"
+            }
+          ]
+        },
+        {
+          "type": "SYMBOL",
+          "name": "_semicolon"
+        }
+      ]
+    },
     "variable_declaration": {
       "type": "SEQ",
       "members": [
@@ -1986,8 +2120,13 @@
           "name": "class_declaration"
         },
         {
-          "type": "SYMBOL",
-          "name": "expression_statement"
+          "type": "ALIAS",
+          "content": {
+            "type": "SYMBOL",
+            "name": "_jsx_sc_expression_statement"
+          },
+          "named": true,
+          "value": "expression_statement"
         },
         {
           "type": "SYMBOL",
@@ -8278,269 +8417,74 @@
     }
   ],
   "conflicts": [
-    [
-      "primary_expression",
-      "pattern"
-    ],
-    [
-      "primary_expression",
-      "object"
-    ],
-    [
-      "array_pattern",
-      "array"
-    ],
-    [
-      "object_pattern",
-      "object"
-    ],
-    [
-      "statement_block",
-      "object"
-    ],
-    [
-      "statement_block",
-      "object",
-      "jsx_expression"
-    ],
-    [
-      "object",
-      "jsx_expression"
-    ],
-    [
-      "method_definition",
-      "arrow_function"
-    ],
-    [
-      "arrow_function",
-      "property_name"
-    ],
-    [
-      "shorthand_property_identifier",
-      "shorthand_property_identifier_pattern"
-    ],
+    ["primary_expression", "pattern"],
+    ["primary_expression", "object"],
+    ["array_pattern", "array"],
+    ["object_pattern", "object"],
+    ["statement_block", "object"],
+    ["statement_block", "object", "jsx_expression"],
+    ["object", "jsx_expression"],
+    ["method_definition", "arrow_function"],
+    ["arrow_function", "property_name"],
+    ["shorthand_property_identifier", "shorthand_property_identifier_pattern"],
     [
       "primary_expression",
       "shorthand_property_identifier",
       "shorthand_property_identifier_pattern"
     ],
-    [
-      "labeled_statement",
-      "arrow_function",
-      "property_name"
-    ],
-    [
-      "primary_expression",
-      "property_name"
-    ],
-    [
-      "assignment_expression",
-      "shorthand_property_identifier_pattern"
-    ],
-    [
-      "import_statement"
-    ],
-    [
-      "required_parameter",
-      "primary_expression"
-    ],
-    [
-      "pattern",
-      "assignment_expression"
-    ],
-    [
-      "jsx_element_name",
-      "jsx_non_namespaced_element_name"
-    ],
-    [
-      "primary_expression",
-      "jsx_element_name"
-    ],
-    [
-      "primary_expression",
-      "jsx_member_name"
-    ],
-    [
-      "primary_expression",
-      "jsx_element"
-    ],
-    [
-      "rest_pattern",
-      "primary_expression"
-    ],
-    [
-      "variable_declaration",
-      "lexical_declaration"
-    ],
-    [
-      "field_definition",
-      "method_definition"
-    ],
-    [
-      "type",
-      "type_identifier"
-    ],
-    [
-      "class_declaration",
-      "class_expression"
-    ],
-    [
-      "primary_expression",
-      "literal_type"
-    ],
-    [
-      "primary_expression",
-      "type",
-      "type_identifier"
-    ],
-    [
-      "primary_expression",
-      "generic_type"
-    ],
-    [
-      "primary_expression",
-      "nested_type_identifier"
-    ],
-    [
-      "arrow_function",
-      "type",
-      "type_identifier"
-    ],
-    [
-      "primary_expression",
-      "arrow_function"
-    ],
-    [
-      "fragment_declaration"
-    ],
-    [
-      "computed_property_name",
-      "array"
-    ],
-    [
-      "assignment_expression",
-      "initializer"
-    ],
-    [
-      "do_statement"
-    ],
-    [
-      "component_statement",
-      "primary_expression"
-    ],
-    [
-      "function_declaration",
-      "function_expression"
-    ],
-    [
-      "required_parameter",
-      "type",
-      "type_identifier"
-    ],
-    [
-      "statement_block",
-      "object",
-      "object_type"
-    ],
-    [
-      "object",
-      "object_type"
-    ],
-    [
-      "method_definition",
-      "property_signature"
-    ],
-    [
-      "required_parameter",
-      "primary_expression",
-      "type",
-      "type_identifier"
-    ],
-    [
-      "pattern",
-      "primary_expression",
-      "type",
-      "type_identifier"
-    ],
-    [
-      "primary_expression",
-      "jsx_element_name",
-      "type_parameter"
-    ],
-    [
-      "spread_element",
-      "jsx_expression"
-    ],
-    [
-      "if_statement"
-    ],
-    [
-      "switch_default"
-    ],
-    [
-      "switch_case"
-    ],
-    [
-      "object_pattern",
-      "object_type"
-    ],
-    [
-      "object_pattern",
-      "object",
-      "object_type"
-    ],
-    [
-      "pattern",
-      "type",
-      "type_identifier"
-    ],
-    [
-      "array_type",
-      "function_type"
-    ],
-    [
-      "intersection_type",
-      "function_type"
-    ],
-    [
-      "union_type",
-      "function_type"
-    ],
-    [
-      "for_in_statement",
-      "primary_expression"
-    ],
-    [
-      "jsx_template_block",
-      "primary_expression"
-    ],
-    [
-      "jsx_template_block"
-    ],
-    [
-      "statement_block",
-      "jsx_expression"
-    ],
-    [
-      "statement_block",
-      "component_statement"
-    ],
-    [
-      "declaration",
-      "component_statement"
-    ],
-    [
-      "jsx_statement_container",
-      "primary_expression"
-    ],
-    [
-      "declaration",
-      "jsx_statement_container"
-    ],
-    [
-      "jsx_statement_container",
-      "object"
-    ]
+    ["labeled_statement", "arrow_function", "property_name"],
+    ["primary_expression", "property_name"],
+    ["assignment_expression", "shorthand_property_identifier_pattern"],
+    ["import_statement"],
+    ["required_parameter", "primary_expression"],
+    ["pattern", "assignment_expression"],
+    ["jsx_element_name", "jsx_non_namespaced_element_name"],
+    ["primary_expression", "jsx_element_name"],
+    ["primary_expression", "jsx_member_name"],
+    ["primary_expression", "jsx_element"],
+    ["rest_pattern", "primary_expression"],
+    ["variable_declaration", "lexical_declaration"],
+    ["field_definition", "method_definition"],
+    ["type", "type_identifier"],
+    ["class_declaration", "class_expression"],
+    ["primary_expression", "literal_type"],
+    ["primary_expression", "type", "type_identifier"],
+    ["primary_expression", "generic_type"],
+    ["primary_expression", "nested_type_identifier"],
+    ["arrow_function", "type", "type_identifier"],
+    ["primary_expression", "arrow_function"],
+    ["fragment_declaration"],
+    ["computed_property_name", "array"],
+    ["assignment_expression", "initializer"],
+    ["do_statement"],
+    ["component_statement", "primary_expression"],
+    ["function_declaration", "function_expression"],
+    ["required_parameter", "type", "type_identifier"],
+    ["statement_block", "object", "object_type"],
+    ["object", "object_type"],
+    ["method_definition", "property_signature"],
+    ["required_parameter", "primary_expression", "type", "type_identifier"],
+    ["pattern", "primary_expression", "type", "type_identifier"],
+    ["primary_expression", "jsx_element_name", "type_parameter"],
+    ["spread_element", "jsx_expression"],
+    ["if_statement"],
+    ["switch_default"],
+    ["switch_case"],
+    ["object_pattern", "object_type"],
+    ["object_pattern", "object", "object_type"],
+    ["pattern", "type", "type_identifier"],
+    ["array_type", "function_type"],
+    ["intersection_type", "function_type"],
+    ["union_type", "function_type"],
+    ["for_in_statement", "primary_expression"],
+    ["jsx_template_block", "primary_expression"],
+    ["jsx_template_block"],
+    ["statement_block", "jsx_expression"],
+    ["statement_block", "component_statement"],
+    ["declaration", "component_statement"],
+    ["jsx_statement_container", "primary_expression"],
+    ["declaration", "jsx_statement_container"],
+    ["jsx_statement_container", "object"]
   ],
   "precedences": [],
   "externals": [
@@ -8571,14 +8515,9 @@
     "_jsx_attribute_value",
     "_jsx_template_child",
     "_jsx_statement_container_statement",
-    "_jsx_statement_container_output"
+    "_jsx_statement_container_output",
+    "_jsx_sc_expression_statement"
   ],
-  "supertypes": [
-    "statement",
-    "declaration",
-    "expression",
-    "primary_expression",
-    "pattern"
-  ],
+  "supertypes": ["statement", "declaration", "expression", "primary_expression", "pattern"],
   "reserved": {}
 }
