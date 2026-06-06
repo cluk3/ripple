@@ -62,6 +62,9 @@
     "component-statements": {
       "patterns": [
         {
+          "include": "#tsrx-template-child-directive"
+        },
+        {
           "include": "#jsx"
         },
         {

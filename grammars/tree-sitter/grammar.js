@@ -428,7 +428,6 @@ module.exports = grammar({
 			seq(
 				'{',
 				optional(field('children', $.jsx_text)),
-				optional($.template_setup_section),
 				repeat(field('children', $._jsx_template_child)),
 				'}',
 			),
