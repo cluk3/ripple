@@ -2144,30 +2144,10 @@
           "value": "{"
         },
         {
-          "type": "CHOICE",
-          "members": [
-            {
-              "type": "FIELD",
-              "name": "children",
-              "content": {
-                "type": "SYMBOL",
-                "name": "jsx_text"
-              }
-            },
-            {
-              "type": "BLANK"
-            }
-          ]
-        },
-        {
           "type": "REPEAT",
           "content": {
-            "type": "FIELD",
-            "name": "children",
-            "content": {
-              "type": "SYMBOL",
-              "name": "_jsx_template_child"
-            }
+            "type": "SYMBOL",
+            "name": "component_statement"
           }
         },
         {
@@ -2599,12 +2579,8 @@
         {
           "type": "REPEAT",
           "content": {
-            "type": "FIELD",
-            "name": "children",
-            "content": {
-              "type": "SYMBOL",
-              "name": "_jsx_template_child"
-            }
+            "type": "SYMBOL",
+            "name": "component_statement"
           }
         }
       ]
@@ -2623,12 +2599,8 @@
         {
           "type": "REPEAT",
           "content": {
-            "type": "FIELD",
-            "name": "children",
-            "content": {
-              "type": "SYMBOL",
-              "name": "_jsx_template_child"
-            }
+            "type": "SYMBOL",
+            "name": "component_statement"
           }
         }
       ]
@@ -8361,10 +8333,6 @@
       "jsx_member_name"
     ],
     [
-      "primary_expression",
-      "jsx_element"
-    ],
-    [
       "rest_pattern",
       "primary_expression"
     ],
@@ -8511,23 +8479,8 @@
       "primary_expression"
     ],
     [
-      "jsx_template_block",
-      "primary_expression"
-    ],
-    [
-      "jsx_template_block"
-    ],
-    [
       "statement_block",
       "jsx_expression"
-    ],
-    [
-      "statement_block",
-      "component_statement"
-    ],
-    [
-      "declaration",
-      "component_statement"
     ],
     [
       "jsx_statement_container",

@@ -35,21 +35,21 @@ const List = ({ items }) => <>
                 (identifier)
                 right: (identifier)
                 body: (jsx_template_block
-                  children: (jsx_text)
-                  children: (jsx_element
-                    open_tag: (jsx_opening_element
-                      name: (jsx_element_name
-                        (identifier)))
-                    children: (jsx_expression
-                      (component_statement
-                        (expression_statement
-                          (member_expression
-                            object: (identifier)
-                            property: (identifier)))))
-                    close_tag: (jsx_closing_element
-                      name: (jsx_element_name
-                        (identifier))))
-                  children: (jsx_text)))
+                  (component_statement
+                    (expression_statement
+                      (jsx_element
+                        open_tag: (jsx_opening_element
+                          name: (jsx_element_name
+                            (identifier)))
+                        children: (jsx_expression
+                          (component_statement
+                            (expression_statement
+                              (member_expression
+                                object: (identifier)
+                                property: (identifier)))))
+                        close_tag: (jsx_closing_element
+                          name: (jsx_element_name
+                            (identifier))))))))
               children: (jsx_text)
               close_tag: (jsx_closing_element
                 name: (jsx_element_name
@@ -98,21 +98,21 @@ const List = ({ items }) => <>
                   object: (identifier)
                   property: (identifier))
                 body: (jsx_template_block
-                  children: (jsx_text)
-                  children: (jsx_element
-                    open_tag: (jsx_opening_element
-                      name: (jsx_element_name
-                        (identifier)))
-                    children: (jsx_expression
-                      (component_statement
-                        (expression_statement
-                          (member_expression
-                            object: (identifier)
-                            property: (identifier)))))
-                    close_tag: (jsx_closing_element
-                      name: (jsx_element_name
-                        (identifier))))
-                  children: (jsx_text)))
+                  (component_statement
+                    (expression_statement
+                      (jsx_element
+                        open_tag: (jsx_opening_element
+                          name: (jsx_element_name
+                            (identifier)))
+                        children: (jsx_expression
+                          (component_statement
+                            (expression_statement
+                              (member_expression
+                                object: (identifier)
+                                property: (identifier)))))
+                        close_tag: (jsx_closing_element
+                          name: (jsx_element_name
+                            (identifier))))))))
               children: (jsx_text)
               close_tag: (jsx_closing_element
                 name: (jsx_element_name
@@ -152,19 +152,19 @@ const App = ({ show }) => <>
               condition: (parenthesized_expression
                 (identifier))
               consequence: (jsx_template_block
-                children: (jsx_text)
-                children: (jsx_element
-                  open_tag: (jsx_opening_element
-                    name: (jsx_element_name
-                      (identifier)))
-                  children: (jsx_expression
-                    (component_statement
-                      (expression_statement
-                        (string))))
-                  close_tag: (jsx_closing_element
-                    name: (jsx_element_name
-                      (identifier))))
-                children: (jsx_text)))
+                (component_statement
+                  (expression_statement
+                    (jsx_element
+                      open_tag: (jsx_opening_element
+                        name: (jsx_element_name
+                          (identifier)))
+                      children: (jsx_expression
+                        (component_statement
+                          (expression_statement
+                            (string))))
+                      close_tag: (jsx_closing_element
+                        name: (jsx_element_name
+                          (identifier))))))))
             children: (jsx_text)
             children: (jsx_expression
               (component_statement
@@ -227,53 +227,53 @@ const App = ({ ready }) => <>
               condition: (parenthesized_expression
                 (identifier))
               consequence: (jsx_template_block
-                children: (jsx_text)
-                children: (jsx_statement_container
-                  statement: (variable_declaration
-                    (variable_declarator
-                      name: (identifier)
-                      (initializer
-                        (string))))
-                  statement: (expression_statement
-                    (jsx_element
-                      open_tag: (jsx_opening_element
-                        name: (jsx_element_name
-                          (identifier)))
-                      children: (jsx_expression
-                        (component_statement
-                          (expression_statement
-                            (identifier))))
-                      close_tag: (jsx_closing_element
-                        name: (jsx_element_name
-                          (identifier))))))
-                children: (jsx_text)))
+                (component_statement
+                  (expression_statement
+                    (jsx_statement_container
+                      statement: (variable_declaration
+                        (variable_declarator
+                          name: (identifier)
+                          (initializer
+                            (string))))
+                      statement: (expression_statement
+                        (jsx_element
+                          open_tag: (jsx_opening_element
+                            name: (jsx_element_name
+                              (identifier)))
+                          children: (jsx_expression
+                            (component_statement
+                              (expression_statement
+                                (identifier))))
+                          close_tag: (jsx_closing_element
+                            name: (jsx_element_name
+                              (identifier))))))))))
             children: (jsx_text)
             children: (jsx_try_expression
               body: (jsx_template_block
-                children: (jsx_text)
-                children: (jsx_statement_container
-                  statement: (variable_declaration
-                    (variable_declarator
-                      name: (identifier)
-                      (initializer
-                        (call_expression
-                          function: (identifier)
-                          arguments: (arguments)))))
-                  statement: (expression_statement
-                    (jsx_element
-                      open_tag: (jsx_opening_element
-                        name: (jsx_element_name
-                          (identifier)))
-                      children: (jsx_expression
-                        (component_statement
-                          (expression_statement
-                            (member_expression
-                              object: (identifier)
-                              property: (identifier)))))
-                      close_tag: (jsx_closing_element
-                        name: (jsx_element_name
-                          (identifier))))))
-                children: (jsx_text)))
+                (component_statement
+                  (expression_statement
+                    (jsx_statement_container
+                      statement: (variable_declaration
+                        (variable_declarator
+                          name: (identifier)
+                          (initializer
+                            (call_expression
+                              function: (identifier)
+                              arguments: (arguments)))))
+                      statement: (expression_statement
+                        (jsx_element
+                          open_tag: (jsx_opening_element
+                            name: (jsx_element_name
+                              (identifier)))
+                          children: (jsx_expression
+                            (component_statement
+                              (expression_statement
+                                (member_expression
+                                  object: (identifier)
+                                  property: (identifier)))))
+                          close_tag: (jsx_closing_element
+                            name: (jsx_element_name
+                              (identifier))))))))))
             children: (jsx_text)
             children: (jsx_expression
               (component_statement
@@ -338,24 +338,24 @@ const App = ({ ready }) => <>
               condition: (parenthesized_expression
                 (identifier))
               consequence: (jsx_template_block
-                children: (jsx_text)
-                children: (jsx_statement_container)
-                children: (jsx_text)
-                children: (jsx_element
-                  open_tag: (jsx_opening_element
-                    name: (jsx_element_name
-                      (identifier)))
-                  children: (jsx_text)
-                  close_tag: (jsx_closing_element
-                    name: (jsx_element_name
-                      (identifier))))
-                children: (jsx_text)))
+                (component_statement
+                  (jsx_statement_container))
+                (component_statement
+                  (expression_statement
+                    (jsx_element
+                      open_tag: (jsx_opening_element
+                        name: (jsx_element_name
+                          (identifier)))
+                      children: (jsx_text)
+                      close_tag: (jsx_closing_element
+                        name: (jsx_element_name
+                          (identifier))))))))
             children: (jsx_text)
             children: (jsx_try_expression
               body: (jsx_template_block
-                children: (jsx_text)
-                children: (jsx_statement_container)
-                children: (jsx_text)))
+                (component_statement
+                  (expression_statement
+                    (jsx_statement_container)))))
             children: (jsx_text)
             children: (jsx_expression
               (component_statement
@@ -370,6 +370,163 @@ const App = ({ ready }) => <>
                     close_tag: (jsx_closing_element
                       name: (jsx_element_name
                         (identifier)))))))
+            children: (jsx_text)
+            close_tag: (jsx_closing_fragment)))))))
+
+==================
+For-of with Setup Statements
+==================
+
+const List = ({ items, showDone }) => <>
+  <ul>
+    @for (const item of items) {
+      if (!showDone && item.done) continue;
+      <li>{item.text}</li>
+    }
+  </ul>
+</>;
+
+---
+
+(program
+  (variable_declaration
+    (variable_declarator
+      name: (identifier)
+      (initializer
+        (arrow_function
+          parameters: (formal_parameters
+            (required_parameter
+              pattern: (object_pattern
+                (shorthand_property_identifier_pattern
+                  (shorthand_property_identifier))
+                (shorthand_property_identifier_pattern
+                  (shorthand_property_identifier)))))
+          body: (jsx_fragment
+            open_tag: (jsx_opening_fragment)
+            children: (jsx_text)
+            children: (jsx_element
+              open_tag: (jsx_opening_element
+                name: (jsx_element_name
+                  (identifier)))
+              children: (jsx_text)
+              children: (jsx_for_expression
+                (identifier)
+                right: (identifier)
+                body: (jsx_template_block
+                  (component_statement
+                    (if_statement
+                      condition: (parenthesized_expression
+                        (binary_expression
+                          left: (unary_expression
+                            argument: (identifier))
+                          right: (member_expression
+                            object: (identifier)
+                            property: (identifier))))
+                      consequence: (continue_statement)))
+                  (component_statement
+                    (expression_statement
+                      (jsx_element
+                        open_tag: (jsx_opening_element
+                          name: (jsx_element_name
+                            (identifier)))
+                        children: (jsx_expression
+                          (component_statement
+                            (expression_statement
+                              (member_expression
+                                object: (identifier)
+                                property: (identifier)))))
+                        close_tag: (jsx_closing_element
+                          name: (jsx_element_name
+                            (identifier))))))))
+              children: (jsx_text)
+              close_tag: (jsx_closing_element
+                name: (jsx_element_name
+                  (identifier))))
+            children: (jsx_text)
+            close_tag: (jsx_closing_fragment)))))))
+
+==================
+Switch Case with Setup Statements
+==================
+
+const App = ({ status, items }) => <>
+  @switch (status) {
+    case 'active':
+      const filtered = items.filter(x => x.active);
+      <ul>{filtered.length}</ul>
+    default:
+      <p>{'None'}</p>
+  }
+</>;
+
+---
+
+(program
+  (variable_declaration
+    (variable_declarator
+      name: (identifier)
+      (initializer
+        (arrow_function
+          parameters: (formal_parameters
+            (required_parameter
+              pattern: (object_pattern
+                (shorthand_property_identifier_pattern
+                  (shorthand_property_identifier))
+                (shorthand_property_identifier_pattern
+                  (shorthand_property_identifier)))))
+          body: (jsx_fragment
+            open_tag: (jsx_opening_fragment)
+            children: (jsx_text)
+            children: (jsx_switch_expression
+              value: (parenthesized_expression
+                (identifier))
+              body: (jsx_switch_body
+                (jsx_switch_case
+                  value: (string)
+                  (component_statement
+                    (variable_declaration
+                      (variable_declarator
+                        name: (identifier)
+                        (initializer
+                          (call_expression
+                            function: (member_expression
+                              object: (identifier)
+                              property: (identifier))
+                            arguments: (arguments
+                              (arrow_function
+                                parameter: (identifier)
+                                body: (member_expression
+                                  object: (identifier)
+                                  property: (identifier)))))))))
+                  (component_statement
+                    (expression_statement
+                      (jsx_element
+                        open_tag: (jsx_opening_element
+                          name: (jsx_element_name
+                            (identifier)))
+                        children: (jsx_expression
+                          (component_statement
+                            (expression_statement
+                              (member_expression
+                                object: (identifier)
+                                property: (identifier)))))
+                        close_tag: (jsx_closing_element
+                          name: (jsx_element_name
+                            (identifier)))))))
+                (jsx_switch_default
+                  (component_statement
+                    (expression_statement
+                      (jsx_element
+                        open_tag: (jsx_opening_element
+                          name: (jsx_element_name
+                            (identifier)))
+                        children: (jsx_expression
+                          (component_statement
+                            (expression_statement
+                              (string))))
+                        close_tag: (jsx_closing_element
+                          name: (jsx_element_name
+                            (identifier)))))))))
             children: (jsx_text)
             close_tag: (jsx_closing_fragment)))))))
 
@@ -411,16 +568,16 @@ const Status = ({ status }) => <>
                   left: (identifier)
                   right: (string)))
               consequence: (jsx_template_block
-                children: (jsx_text)
-                children: (jsx_element
-                  open_tag: (jsx_opening_element
-                    name: (jsx_element_name
-                      (identifier)))
-                  children: (jsx_text)
-                  close_tag: (jsx_closing_element
-                    name: (jsx_element_name
-                      (identifier))))
-                children: (jsx_text)))
+                (component_statement
+                  (expression_statement
+                    (jsx_element
+                      open_tag: (jsx_opening_element
+                        name: (jsx_element_name
+                          (identifier)))
+                      children: (jsx_text)
+                      close_tag: (jsx_closing_element
+                        name: (jsx_element_name
+                          (identifier))))))))
             children: (jsx_text)
             children: (jsx_expression
               (component_statement
@@ -497,43 +654,48 @@ const Status = ({ status }) => <>
               body: (jsx_switch_body
                 (jsx_switch_case
                   value: (string)
-                  children: (jsx_text)
-                  children: (jsx_element
-                    open_tag: (jsx_opening_element
-                      name: (jsx_element_name
-                        (identifier)))
-                    children: (jsx_expression
-                      (component_statement
-                        (expression_statement
-                          (string))))
-                    close_tag: (jsx_closing_element
-                      name: (jsx_element_name
-                        (identifier))))
-                  children: (jsx_text)
-                  children: (jsx_element
-                    open_tag: (jsx_opening_element
-                      name: (jsx_element_name
-                        (identifier)))
-                    children: (jsx_expression
-                      (component_statement
-                        (expression_statement
-                          (string))))
-                    close_tag: (jsx_closing_element
-                      name: (jsx_element_name
-                        (identifier))))
-                  children: (jsx_text)
-                  children: (jsx_element
-                    open_tag: (jsx_opening_element
-                      name: (jsx_element_name
-                        (identifier)))
-                    children: (jsx_expression
-                      (component_statement
-                        (expression_statement
-                          (string))))
-                    close_tag: (jsx_closing_element
-                      name: (jsx_element_name
-                        (identifier))))
-                  children: (jsx_text))))
+                  (component_statement
+                    (expression_statement
+                      (jsx_element
+                        open_tag: (jsx_opening_element
+                          name: (jsx_element_name
+                            (identifier)))
+                        children: (jsx_expression
+                          (component_statement
+                            (expression_statement
+                              (string))))
+                        close_tag: (jsx_closing_element
+                          name: (jsx_element_name
+                            (identifier)))))))
+                (jsx_switch_case
+                  value: (string)
+                  (component_statement
+                    (expression_statement
+                      (jsx_element
+                        open_tag: (jsx_opening_element
+                          name: (jsx_element_name
+                            (identifier)))
+                        children: (jsx_expression
+                          (component_statement
+                            (expression_statement
+                              (string))))
+                        close_tag: (jsx_closing_element
+                          name: (jsx_element_name
+                            (identifier)))))))
+                (jsx_switch_default
+                  (component_statement
+                    (expression_statement
+                      (jsx_element
+                        open_tag: (jsx_opening_element
+                          name: (jsx_element_name
+                            (identifier)))
+                        children: (jsx_expression
+                          (component_statement
+                            (expression_statement
+                              (string))))
+                        close_tag: (jsx_closing_element
+                          name: (jsx_element_name
+                            (identifier)))))))))
             children: (jsx_text)
             close_tag: (jsx_closing_fragment)))))))
 
@@ -563,11 +725,11 @@ const SuspenseBoundary = () => <>
             children: (jsx_text)
             children: (jsx_try_expression
               body: (jsx_template_block
-                children: (jsx_text)
-                children: (jsx_self_closing_element
-                  name: (jsx_non_namespaced_element_name
-                    (identifier)))
-                children: (jsx_text)))
+                (component_statement
+                  (expression_statement
+                    (jsx_self_closing_element
+                      name: (jsx_non_namespaced_element_name
+                        (identifier)))))))
             children: (jsx_text)
             children: (jsx_expression
               (component_statement
@@ -612,11 +774,11 @@ const App = () => <>
             children: (jsx_text)
             children: (jsx_try_expression
               body: (jsx_template_block
-                children: (jsx_text)
-                children: (jsx_self_closing_element
-                  name: (jsx_non_namespaced_element_name
-                    (identifier)))
-                children: (jsx_text)))
+                (component_statement
+                  (expression_statement
+                    (jsx_self_closing_element
+                      name: (jsx_non_namespaced_element_name
+                        (identifier)))))))
             children: (jsx_text)
             children: (jsx_expression
               (component_statement
@@ -744,27 +906,27 @@ const Boundary = () => @try {
             (parenthesized_expression
               (identifier))
             (jsx_template_block
-              (jsx_text)
-              (jsx_element
-                (jsx_opening_element
-                  (jsx_element_name
-                    (identifier)))
-                (jsx_text)
-                (jsx_closing_element
-                  (jsx_element_name
-                    (identifier))))
-              (jsx_text))
+              (component_statement
+                (expression_statement
+                  (jsx_element
+                    (jsx_opening_element
+                      (jsx_element_name
+                        (identifier)))
+                    (jsx_text)
+                    (jsx_closing_element
+                      (jsx_element_name
+                        (identifier)))))))
             (jsx_template_block
-              (jsx_text)
-              (jsx_element
-                (jsx_opening_element
-                  (jsx_element_name
-                    (identifier)))
-                (jsx_text)
-                (jsx_closing_element
-                  (jsx_element_name
-                    (identifier))))
-              (jsx_text)))))))
+              (component_statement
+                (expression_statement
+                  (jsx_element
+                    (jsx_opening_element
+                      (jsx_element_name
+                        (identifier)))
+                    (jsx_text)
+                    (jsx_closing_element
+                      (jsx_element_name
+                        (identifier))))))))))))
   (variable_declaration
     (variable_declarator
       (identifier)
@@ -773,20 +935,20 @@ const Boundary = () => @try {
           (formal_parameters)
           (jsx_try_expression
             (jsx_template_block
-              (jsx_text)
-              (jsx_self_closing_element
-                (jsx_non_namespaced_element_name
-                  (identifier)))
-              (jsx_text))
+              (component_statement
+                (expression_statement
+                  (jsx_self_closing_element
+                    (jsx_non_namespaced_element_name
+                      (identifier))))))
             (jsx_pending_clause
               (jsx_template_block
-                (jsx_text)
-                (jsx_element
-                  (jsx_opening_element
-                    (jsx_element_name
-                      (identifier)))
-                  (jsx_text)
-                  (jsx_closing_element
-                    (jsx_element_name
-                      (identifier))))
-                (jsx_text)))))))))
+                (component_statement
+                  (expression_statement
+                    (jsx_element
+                      (jsx_opening_element
+                        (jsx_element_name
+                          (identifier)))
+                      (jsx_text)
+                      (jsx_closing_element
+                        (jsx_element_name
+                          (identifier))))))))))))))

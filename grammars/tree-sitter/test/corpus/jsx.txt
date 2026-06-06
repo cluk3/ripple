@@ -484,16 +484,16 @@ function WithControlFlow(x) {
               condition: (parenthesized_expression
                 (identifier))
               consequence: (jsx_template_block
-                children: (jsx_text)
-                children: (jsx_element
-                  open_tag: (jsx_opening_element
-                    name: (jsx_element_name
-                      (identifier)))
-                  children: (jsx_text)
-                  close_tag: (jsx_closing_element
-                    name: (jsx_element_name
-                      (identifier))))
-                children: (jsx_text)))
+                (component_statement
+                  (expression_statement
+                    (jsx_element
+                      open_tag: (jsx_opening_element
+                        name: (jsx_element_name
+                          (identifier)))
+                      children: (jsx_text)
+                      close_tag: (jsx_closing_element
+                        name: (jsx_element_name
+                          (identifier))))))))
             children: (jsx_text)
             children: (jsx_expression
               (component_statement

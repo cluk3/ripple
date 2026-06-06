@@ -70,7 +70,6 @@ module.exports = grammar({
 		[$.jsx_element_name, $.jsx_non_namespaced_element_name],
 		[$.primary_expression, $.jsx_element_name],
 		[$.primary_expression, $.jsx_member_name],
-		[$.primary_expression, $.jsx_element],
 		[$.rest_pattern, $.primary_expression],
 		[$.variable_declaration, $.lexical_declaration],
 		[$.field_definition, $.method_definition],
@@ -106,11 +105,7 @@ module.exports = grammar({
 		[$.intersection_type, $.function_type],
 		[$.union_type, $.function_type],
 		[$.for_in_statement, $.primary_expression],
-		[$.jsx_template_block, $.primary_expression],
-		[$.jsx_template_block],
 		[$.statement_block, $.jsx_expression],
-		[$.statement_block, $.component_statement],
-		[$.declaration, $.component_statement],
 		[$.jsx_statement_container, $.primary_expression],
 		[$.declaration, $.jsx_statement_container],
 		[$.jsx_statement_container, $.object],
@@ -446,13 +441,7 @@ module.exports = grammar({
 				'}',
 			),
 
-		jsx_template_block: ($) =>
-			seq(
-				'{',
-				optional(field('children', $.jsx_text)),
-				repeat(field('children', $._jsx_template_child)),
-				'}',
-			),
+		jsx_template_block: ($) => seq('{', repeat($.component_statement), '}'),
 
 		_jsx_template_child: ($) =>
 			choice(
@@ -528,15 +517,9 @@ module.exports = grammar({
 		jsx_switch_body: ($) => seq('{', repeat(choice($.jsx_switch_case, $.jsx_switch_default)), '}'),
 
 		jsx_switch_case: ($) =>
-			seq(
-				'case',
-				field('value', $.expression),
-				':',
-				repeat(field('children', $._jsx_template_child)),
-			),
+			seq('case', field('value', $.expression), ':', repeat($.component_statement)),
 
-		jsx_switch_default: ($) =>
-			seq('default', ':', repeat(field('children', $._jsx_template_child))),
+		jsx_switch_default: ($) => seq('default', ':', repeat($.component_statement)),
 
 		jsx_try_expression: ($) =>
 			prec(
