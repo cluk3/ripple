@@ -1053,7 +1053,6 @@ module.exports = grammar({
 
 		_jsx_child: ($) =>
 			choice(
-				$.template_setup_section,
 				$.jsx_if_expression,
 				$.jsx_for_expression,
 				$.jsx_switch_expression,

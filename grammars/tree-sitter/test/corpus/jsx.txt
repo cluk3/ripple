@@ -307,6 +307,7 @@ export function Test(props) {
                                       (member_expression
                                         object: (identifier)
                                         property: (identifier)))))))
+                            children: (jsx_text)
                             close_tag: (jsx_closing_element
                               name: (jsx_element_name
                                 (identifier))))))))))
@@ -340,7 +341,9 @@ export function Test(props) {
                                       (member_expression
                                         object: (identifier)
                                         property: (identifier)))))))
+                            children: (jsx_text)
                             close_tag: (jsx_closing_fragment)))))))))
+            children: (jsx_text)
             close_tag: (jsx_closing_fragment)))))))
 
 ==================
@@ -443,6 +446,7 @@ function WithFragment() {
               close_tag: (jsx_closing_element
                 name: (jsx_element_name
                   (identifier))))
+            children: (jsx_text)
             children: (style_element
               (raw_text))
             children: (jsx_text)
@@ -497,76 +501,6 @@ function WithControlFlow(x) {
                     (expression_statement
                       (null))))
                 children: (jsx_text)))
-            children: (jsx_text)
-            close_tag: (jsx_closing_fragment)))))))
-
-==================
-Lone Template Fence
-==================
-
-const App = () => <>
-  ---
-  <div>Ready</div>
-</>;
-
----
-
-(program
-  (variable_declaration
-    (variable_declarator
-      name: (identifier)
-      (initializer
-        (arrow_function
-          parameters: (formal_parameters)
-          body: (jsx_fragment
-            open_tag: (jsx_opening_fragment)
-            children: (jsx_text)
-            children: (template_setup_section
-              fence: (template_fence))
-            children: (jsx_text)
-            children: (jsx_element
-              open_tag: (jsx_opening_element
-                name: (jsx_element_name
-                  (identifier)))
-              children: (jsx_text)
-              close_tag: (jsx_closing_element
-                name: (jsx_element_name
-                  (identifier))))
-            close_tag: (jsx_closing_fragment)))))))
-
-==========================================
-Function Return Async Native Declaration
-==========================================
-
-function WithAsyncDeclaration() {
-  return <>
-    async function load() {
-      return 1;
-    }
-    ---
-    async work
-  </>;
-}
-
----
-
-(program
-  (expression_statement
-    (function_expression
-      name: (identifier)
-      parameters: (formal_parameters)
-      body: (statement_block
-        (return_statement
-          (jsx_fragment
-            open_tag: (jsx_opening_fragment)
-            children: (template_setup_section
-              statement: (function_declaration
-                name: (identifier)
-                parameters: (formal_parameters)
-                body: (statement_block
-                  (return_statement
-                    (number))))
-              fence: (template_fence))
             children: (jsx_text)
             close_tag: (jsx_closing_fragment)))))))
 

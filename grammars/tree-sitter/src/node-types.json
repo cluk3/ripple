@@ -2068,10 +2068,6 @@
           {
             "type": "style_element",
             "named": true
-          },
-          {
-            "type": "template_setup_section",
-            "named": true
           }
         ]
       },
@@ -2305,10 +2301,6 @@
           },
           {
             "type": "style_element",
-            "named": true
-          },
-          {
-            "type": "template_setup_section",
             "named": true
           }
         ]
