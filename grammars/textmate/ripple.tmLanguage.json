@@ -268,7 +268,7 @@
       "name": "meta.directive.setup.tsrx",
       "contentName": "source.js.embedded.tsrx-isolated",
       "begin": "(?=[ \\t]*(?:if|continue|break|return|throw)(?![_$[:alnum:]]))",
-      "end": "(?<=;)|(?=\\})",
+      "end": "(?<=;)|(?=\\})|(?=^[ \\t]*(?:<[a-zA-Z_$/>]|@(?:\\{|if|for|switch|try)(?![_$[:alnum:]])))",
       "patterns": [
         {
           "include": "#component-statements"

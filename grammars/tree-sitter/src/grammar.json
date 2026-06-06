@@ -2051,47 +2051,6 @@
         }
       ]
     },
-    "_jsx_statement_container_output": {
-      "type": "CHOICE",
-      "members": [
-        {
-          "type": "SYMBOL",
-          "name": "jsx_element"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "jsx_fragment"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "jsx_self_closing_element"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "jsx_if_expression"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "jsx_for_expression"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "jsx_switch_expression"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "jsx_try_expression"
-        },
-        {
-          "type": "PREC",
-          "value": 2,
-          "content": {
-            "type": "SYMBOL",
-            "name": "style_element"
-          }
-        }
-      ]
-    },
     "jsx_statement_container": {
       "type": "SEQ",
       "members": [
@@ -2113,22 +2072,6 @@
               "name": "_jsx_statement_container_statement"
             }
           }
-        },
-        {
-          "type": "CHOICE",
-          "members": [
-            {
-              "type": "FIELD",
-              "name": "children",
-              "content": {
-                "type": "SYMBOL",
-                "name": "_jsx_statement_container_output"
-              }
-            },
-            {
-              "type": "BLANK"
-            }
-          ]
         },
         {
           "type": "STRING",
@@ -8570,8 +8513,7 @@
     "_jsx_child",
     "_jsx_attribute_value",
     "_jsx_template_child",
-    "_jsx_statement_container_statement",
-    "_jsx_statement_container_output"
+    "_jsx_statement_container_statement"
   ],
   "supertypes": [
     "statement",

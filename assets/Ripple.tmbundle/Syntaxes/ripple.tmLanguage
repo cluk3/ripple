@@ -8901,7 +8901,7 @@
 			<key>contentName</key>
 			<string>source.js.embedded.tsrx-isolated</string>
 			<key>end</key>
-			<string>(?&lt;=;)|(?=\})</string>
+			<string>(?&lt;=;)|(?=\})|(?=^[ \t]*(?:&lt;[a-zA-Z_$/>]|@(?:\{|if|for|switch|try)(?![_$[:alnum:]])))</string>
 			<key>name</key>
 			<string>meta.directive.setup.tsrx</string>
 			<key>patterns</key>

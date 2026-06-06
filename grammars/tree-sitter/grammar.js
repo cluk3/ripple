@@ -40,7 +40,6 @@ module.exports = grammar({
 		$._jsx_attribute_value,
 		$._jsx_template_child,
 		$._jsx_statement_container_statement,
-		$._jsx_statement_container_output,
 	],
 
 	word: ($) => $.identifier,
@@ -425,24 +424,11 @@ module.exports = grammar({
 				$.statement_block,
 			),
 
-		_jsx_statement_container_output: ($) =>
-			choice(
-				$.jsx_element,
-				$.jsx_fragment,
-				$.jsx_self_closing_element,
-				$.jsx_if_expression,
-				$.jsx_for_expression,
-				$.jsx_switch_expression,
-				$.jsx_try_expression,
-				prec(2, $.style_element),
-			),
-
 		jsx_statement_container: ($) =>
 			seq(
 				'@',
 				'{',
 				repeat(field('statement', $._jsx_statement_container_statement)),
-				optional(field('children', $._jsx_statement_container_output)),
 				'}',
 			),
 
